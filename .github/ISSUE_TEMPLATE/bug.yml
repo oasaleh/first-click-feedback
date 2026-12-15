@@ -1,0 +1,53 @@
+name: Report a bug
+description: Tell us about a missed click, unexpected behavior, or another problem with First Click.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Check existing reports](https://github.com/oasaleh/first-click-feedback/issues?q=is%3Aissue%20label%3Abug) first. This report is public. Please leave out private details, screenshots of sensitive content, and full logs.
+  - type: input
+    id: versions
+    attributes:
+      label: First Click and macOS versions
+      description: Include both versions if known. You can find your macOS version in About This Mac.
+      placeholder: First Click version, macOS version
+    validations:
+      required: true
+  - type: input
+    id: destination
+    attributes:
+      label: Affected app and version
+      description: Which app were you clicking into? If the problem happens everywhere, say so.
+      placeholder: App name and version, if known
+  - type: dropdown
+    id: input-device
+    attributes:
+      label: Input device
+      options:
+        - Mouse
+        - Trackpad
+        - Both mouse and trackpad
+        - Other or not applicable
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: For click problems, include which window was in front and what you clicked in the other window.
+      placeholder: |
+        1. Put a browser in front of a text editor.
+        2. Click a visible line of text in the editor.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+      description: If you tried the same steps with First Click paused, tell us whether that changed the result.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostic outcome and reason (optional)
+      description: If you already have a relevant event under Diagnostics, share just the outcome and reason. There is no need to enable recording or post your history.

@@ -1,0 +1,20 @@
+name: Suggest a feature
+description: Describe a workflow First Click could improve.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Browse existing requests](https://github.com/oasaleh/first-click-feedback/issues?q=is%3Aissue%20label%3Aenhancement) and add a thumbs-up if someone has already suggested your idea. This post is public.
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What are you trying to do?
+      description: A short example of where you get stuck is helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How would you like First Click to behave?
+      description: Describe what should change and when, if you have a specific solution in mind.

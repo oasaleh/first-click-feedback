@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/oasaleh/first-click-feedback/discussions/categories/q-a
+    about: Get help with setup, permissions, exclusions, or how First Click works.
+  - name: Browse known issues
+    url: https://github.com/oasaleh/first-click-feedback/issues?q=is%3Aissue%20is%3Aopen%20label%3Abug
+    about: Look for an existing report before filing a new one.
